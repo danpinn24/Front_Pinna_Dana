@@ -3,47 +3,70 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>DI Soluciones Gráficas</title>
+		<title>DL Soluciones Gráficas</title>
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="style.css" />
 	</head>
 	<body>
 		<div class="container">
 			<header>
-				<div class="logo">
-					<div class="circle-placeholder">Logo</div>
-				</div>
-				
-				<h1 class="site-title">DL Soluciones Gráficas</h1>
-				
-				<div class="menu-container">
-					<button id="menu-toggle" class="menu-btn">Menú ☰</button>
-					<nav id="dropdown-menu" class="hidden">
-						<ul>
-							<li><a href="#">Inicio</a></li>
-							<li><a href="#">Nosotros</a></li>
-							<li><a href="#">Servicios</a></li>
-							<li><a href="#">Presupuesto</a></li>
-							<li><a href="#">Contacto</a></li>
-						</ul>
-					</nav>
+				<div class="header-content">
+					<div class="logo">
+						<img src="img/logo.png" alt="Logo DL Soluciones Gráficas" class="logo-img">
+					</div>
+					
+					<nav class="main-nav">
+    <button id="menu-toggle" class="menu-btn">☰</button>
+    <ul id="nav-menu" class="nav-links hidden-mobile">
+        <li><a href="#" class="active" id="link-inicio">Inicio</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#" id="link-materiales">Listado de Materiales</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+</nav>
 				</div>
 			</header>
 
-			<main class="white-bg">
-				<div class="cards" id="cards">
-					</div>
-			</main>
+			<main>
+    <div id="contenedor-inicio">
+        <section class="hero">
+            <h2>Impresiones de Alta Calidad</h2>
+            <p>Transformamos tus ideas en soluciones gráficas impactantes.</p>
+        </section>
+
+        <section class="services-section">
+            <h3>Nuestros Servicios</h3>
+            <div class="cards" id="cards">
+                </div>
+        </section>
+    </div>
+
+    <div id="contenedor-materiales" class="hidden">
+        <section class="materials-section">
+            <h3>Catálogo de Materiales Base</h3>
+            <p class="loading-text">Cargando materiales...</p>
+            <div class="materials-grid" id="materials-grid">
+                </div>
+        </section>
+    </div>
+</main>
 
 			<footer>
-				<div class="networks">
-					<ul>
-						<li><a href="#"><img src="img\dire1.webp" alt="Ubicación" class="footer-icon"> <span>Tandil, Buenos Aires</span></a></li>
-						<li><a href="#"><img src="img\ig1.webp" alt="Instagram" class="footer-icon"><span>@DL_solucionesgraficas</span></a></li>
-						<li><a href="#"><img src="img\was.webp" alt="WhatsApp" class="footer-icon"></a><span>+549 2494 626979</span></li>
-					</ul>
+				<div class="footer-content">
+					<p class="footer-logo">DL Soluciones Gráficas</p>
+					<div class="networks">
+						<ul>
+							<li><a href="#"><img src="img/dire1.webp" alt="Ubicación" class="footer-icon"> <span>Tandil, Buenos Aires</span></a></li>
+							<li><a href="#"><img src="img/ig1.webp" alt="Instagram" class="footer-icon"><span>@DL_solucionesgraficas</span></a></li>
+							<li><a href="#"><img src="img/was.webp" alt="WhatsApp" class="footer-icon"><span>+54 2494 626979</span></a></li>
+						</ul>
+					</div>
+					<p class="copyright">&copy; 2026 DL Soluciones Gráficas. Todos los derechos reservados.</p>
 				</div>
 			</footer>
 		</div>
 		<script src="script.js"></script>
+        <script src="materiales.js"></script> </body>
 	</body>
 </html>
